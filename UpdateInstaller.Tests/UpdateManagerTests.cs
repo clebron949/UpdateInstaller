@@ -10,7 +10,7 @@ public class UpdateManagerTests
     }
 
     [Test]
-    public void Test1()
+    public void CheckAppVersionTest()
     {
         const string applicationPath = "/Users/clebron949/RiderProjects/FluentBlazor/FluentBlazor/bin/Debug/net9.0/FluentBlazor";
         var version = UpdateManager.GetApplicationVersion(applicationPath);
